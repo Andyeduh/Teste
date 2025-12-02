@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Painel do Sistema</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Painel – Cadastro de Funcionários com Biometria</h2>
+
+<button onclick="logout()">Sair</button>
+
+<h3>Cadastrar Funcionário</h3>
+
+<div class="form">
+    <label>Nome:</label>
+    <input id="nome" type="text">
+
+    <label>CPF:</label>
+    <input id="cpf" type="text">
+
+    <label>Idade:</label>
+    <input id="idade" type="number">
+
+    <label>Cargo:</label>
+    <input id="cargo" type="text">
+
+    <label>Biometria:</label>
+    <video id="camera" autoplay></video>
+
+    <canvas id="foto" style="display:none;"></canvas>
+
+    <button onclick="tirarFoto()">Capturar Foto</button>
+    <button onclick="salvarFuncionario()">Salvar Funcionário</button>
+</div>
+
+<h3>Buscar Funcionário por CPF</h3>
+<input id="buscarCpf">
+<button onclick="buscarCPF()">Buscar</button>
+
+<div id="resultadoBusca"></div>
+
+<h3>Funcionários Cadastrados</h3>
+<button onclick="exportarJSON()">Exportar JSON</button>
+
+<div id="lista"></div>
+
+<script src="cadastro.js"></script>
+</body>
+</html>

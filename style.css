@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+}
+
+input, button {
+    padding: 10px;
+    margin-top: 10px;
+}
+
+button {
+    cursor: pointer;
+}
+
+video {
+    width: 300px;
+    margin-top: 10px;
+}
+
+.login-box {
+    width: 300px;
+    margin: auto;
+    margin-top: 80px;
+    display: flex;
+    flex-direction: column;
+}
